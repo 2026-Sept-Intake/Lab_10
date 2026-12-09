@@ -11,7 +11,7 @@ static void trim_newline(char *str) {
     }
 }
 
-/* Counts occurrences of target in a 2D array using pointer arithmetic */
+// Counts occurrences of target in a 2D array using pointer arithmetic 
 int count_occurrences(char (*items)[MAX_LENGTH], int count, const char *target) {
     int matches = 0;
 
